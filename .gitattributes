@@ -1,0 +1,5 @@
+# Keep the datasets byte-for-byte identical on every platform (no line-ending conversion)
+*.csv -text
+
+# Notebooks always use LF line endings
+*.ipynb text eol=lf

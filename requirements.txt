@@ -1,0 +1,28 @@
+# Versions used for the thesis experiments (Python 3.13)
+
+numpy==2.4.4
+pandas==3.0.2
+scipy==1.17.1
+scikit-learn==1.8.0
+joblib==1.5.3
+matplotlib==3.10.8
+tabulate==0.10.0
+
+# NLP preprocessing
+nltk==3.9.4
+spacy==3.8.14
+# spaCy language models (run after installing the requirements):
+#   python -m spacy download en_core_web_sm
+#   python -m spacy download pt_core_news_sm
+
+# Transformers
+# On Windows, the PyPI torch wheel is CPU-only. For GPU fine-tuning install the CUDA build first:
+#   pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
+torch==2.6.0
+transformers==5.4.0
+tokenizers==0.22.2
+sentencepiece==0.2.1
+protobuf==6.33.6
+
+# Jupyter kernel
+ipykernel==7.2.0
