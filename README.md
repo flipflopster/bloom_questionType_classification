@@ -32,8 +32,8 @@ What the notebook does:
   optionally be appended to the question as `question? A) option B) option ...`.
 - **Preprocessing (transformers)**: the raw question text, optionally followed by the answer options in the same format.
 - **Text representation**: scikit-learn `CountVectorizer` (BOW) or `TfidfVectorizer` (TF-IDF). The token pattern is
-  extended to keep the option markers `a)`–`e)` and `?`. The vocabulary is learned from all questions of the dataset
-  before the train/test splits. Transformers use their pretrained tokenizers, with a maximum of 100 tokens.
+  extended to keep the option markers `a)`–`e)` and `?`. In every run the vocabulary is learned from the training
+  part only. Transformers use their pretrained tokenizers, with a maximum of 100 tokens.
 - **Classification**: `SVC()` with default parameters and `LogisticRegression(max_iter=1000)`. The transformers are
   fine-tuned end-to-end (encoder and classification head) for 10 epochs, with batch size 32 and AdamW at learning
   rate 2e-5.
